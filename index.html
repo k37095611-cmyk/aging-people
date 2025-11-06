@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Senior Wellness Hub - Health & Wellness for Aging Adults</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <h1>🏥 Senior Wellness Hub</h1>
+      </div>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="nav-menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="contact-us.html">Contact</a>
+        <a href="signin.html">Sign In</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Your Complete Guide to Healthy Aging</h2>
+      <p>Discover comprehensive resources for reverse mortgages, smart home technology, nutrition, fitness, yoga, and immune support.</p>
+      <button class="cta-btn" onclick="document.getElementById('topics').scrollIntoView({behavior: 'smooth'})">Explore Topics</button>
+    </div>
+  </section>
+
+  <!-- Main Topics Section -->
+  <section class="topics-section" id="topics">
+    <h2>Our Health & Wellness Topics</h2>
+    <p class="section-subtitle">Click on any subtopic card to learn more</p>
+    
+    <!-- Topic 1: Reverse Mortgage -->
+    <div class="main-topic">
+      <h3 class="topic-title">💰 Reverse Mortgage Pros & Cons</h3>
+      <div class="subtopics-grid">
+        <div class="subtopic-card" onclick="openSubtopicModal('reverse-mortgage-what-is')">
+          <h4>What is a Reverse Mortgage?</h4>
+          <p>Understanding reverse mortgages and how they work</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('reverse-mortgage-advantages')">
+          <h4>Advantages</h4>
+          <p>Financial flexibility and home equity access</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('reverse-mortgage-disadvantages')">
+          <h4>Disadvantages</h4>
+          <p>Costs, fees, and potential drawbacks</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('reverse-mortgage-eligibility')">
+          <h4>Eligibility Requirements</h4>
+          <p>Who qualifies for reverse mortgages</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('reverse-mortgage-financial')">
+          <h4>Financial Planning</h4>
+          <p>Long-term financial considerations</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('reverse-mortgage-types')">
+          <h4>Types of Mortgages</h4>
+          <p>HECM, proprietary, and single-purpose options</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('reverse-mortgage-repayment')">
+          <h4>Repayment & Termination</h4>
+          <p>When and how reverse mortgages are paid back</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Topic 2: Smart Home Devices -->
+    <div class="main-topic">
+      <h3 class="topic-title">🏠 Smart Home Devices for Aging in Place</h3>
+      <div class="subtopics-grid">
+        <div class="subtopic-card" onclick="openSubtopicModal('smart-devices-fall')">
+          <h4>Fall Detection Systems</h4>
+          <p>Automatic alert systems for safety</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('smart-devices-voice')">
+          <h4>Voice Assistants</h4>
+          <p>Hands-free smart speakers and assistance</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('smart-devices-lighting')">
+          <h4>Smart Lighting</h4>
+          <p>Motion-activated and scheduled lighting</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('smart-devices-medication')">
+          <h4>Medication Management</h4>
+          <p>Smart dispensers and reminders</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('smart-devices-doors')">
+          <h4>Smart Doors & Sensors</h4>
+          <p>Smart locks and security sensors</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('smart-devices-thermostat')">
+          <h4>Smart Thermostats</h4>
+          <p>Automated climate control systems</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('smart-devices-cameras')">
+          <h4>Smart Cameras</h4>
+          <p>Video doorbells and security cameras</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('smart-devices-medical-alert')">
+          <h4>Medical Alert Devices</h4>
+          <p>24/7 emergency response systems</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Topic 3: Nutrition, Fitness & Yoga -->
+    <div class="main-topic">
+      <h3 class="topic-title">🧘 Nutrition, Fitness & Yoga for Older Adults</h3>
+      <div class="subtopics-grid">
+        <div class="subtopic-card" onclick="openSubtopicModal('nutrition-needs')">
+          <h4>Nutritional Needs</h4>
+          <p>What seniors need for optimal health</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('nutrition-balanced-diet')">
+          <h4>Balanced Diet Plan</h4>
+          <p>Creating healthy meal plans</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('nutrition-safe-exercise')">
+          <h4>Safe Exercise Routines</h4>
+          <p>Low-impact activities for seniors</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('nutrition-yoga-benefits')">
+          <h4>Benefits of Yoga</h4>
+          <p>Flexibility, balance, and stress relief</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('nutrition-yoga-poses')">
+          <h4>Gentle Yoga Poses</h4>
+          <p>Daily practice for seniors</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('nutrition-dietary-restrictions')">
+          <h4>Dietary Restrictions</h4>
+          <p>Managing health-related diet modifications</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('nutrition-muscle-loss')">
+          <h4>Preventing Muscle Loss</h4>
+          <p>Maintaining strength and independence</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('nutrition-mental-health')">
+          <h4>Mental Health Through Movement</h4>
+          <p>Exercise for mood and cognitive health</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Topic 4: Vitamins & Immune Support -->
+    <div class="main-topic">
+      <h3 class="topic-title">💊 Vitamins & Immune Support</h3>
+      <div class="subtopics-grid">
+        <div class="subtopic-card" onclick="openSubtopicModal('vitamins-essential')">
+          <h4>Essential Vitamins</h4>
+          <p>Key vitamins for senior health</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('vitamins-minerals')">
+          <h4>Important Minerals</h4>
+          <p>Calcium, magnesium, zinc, and more</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('vitamins-immune-foods')">
+          <h4>Immune-Boosting Foods</h4>
+          <p>Natural foods for immune health</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('vitamins-probiotics')">
+          <h4>Probiotics & Gut Health</h4>
+          <p>Supporting digestion and immunity</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('vitamins-antioxidants')">
+          <h4>Antioxidants & Benefits</h4>
+          <p>Fighting free radicals and aging</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('vitamins-drug-interactions')">
+          <h4>Drug-Supplement Interactions</h4>
+          <p>Safety considerations for medications</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('vitamins-hydration')">
+          <h4>Hydration & Immunity</h4>
+          <p>Why water matters for immune function</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('vitamins-personalized')">
+          <h4>Personalized Supplement Plan</h4>
+          <p>Creating your custom supplement routine</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBTOPIC MODALS - Reverse Mortgage -->
+  <div class="subtopic-modal" id="reverse-mortgage-what-is-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>What is a Reverse Mortgage?</h2>
+      </div>
+      <div class="modal-body">
+        <p>A reverse mortgage is a loan that allows homeowners age 62 or older to borrow against the equity in their home. Unlike a traditional mortgage where you make monthly payments, with a reverse mortgage, the lender makes payments to you. The loan is typically paid back when you sell your home, move out, or pass away. This can be a useful financial tool for seniors looking to access their home's equity without having to move.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="reverse-mortgage-advantages-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Advantages of Reverse Mortgages</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Financial Flexibility:</strong> Access a large sum of money or regular monthly payments from your home's equity.</p>
+        <p><strong>No Monthly Payments:</strong> Unlike traditional mortgages, you won't have monthly payments to worry about.</p>
+        <p><strong>Stay in Your Home:</strong> You can continue living in your home while accessing its value.</p>
+        <p><strong>Flexible Withdrawal Options:</strong> Choose between a lump sum, line of credit, or monthly payments based on your needs.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="reverse-mortgage-disadvantages-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Disadvantages of Reverse Mortgages</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>High Fees:</strong> Reverse mortgages typically come with high upfront costs and fees.</p>
+        <p><strong>Reduces Inheritance:</strong> The loan reduces the equity available for heirs.</p>
+        <p><strong>Home Maintenance Required:</strong> You must maintain your home and pay property taxes.</p>
+        <p><strong>Interest Accumulation:</strong> Interest accrues over time, increasing the debt.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="reverse-mortgage-eligibility-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Eligibility Requirements</h2>
+      </div>
+      <div class="modal-body">
+        <p>To qualify for a reverse mortgage, you must be at least 62 years old, own your home or have significant equity in it, live in your home as your primary residence, and have sufficient home equity. Additionally, you must meet with a HUD-approved counselor to discuss the implications and alternatives before proceeding.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="reverse-mortgage-financial-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Financial Planning Considerations</h2>
+      </div>
+      <div class="modal-body">
+        <p>Before taking out a reverse mortgage, carefully consider your long-term financial goals, your age and life expectancy, your plans to stay in your home, and how it will affect your ability to qualify for other financial assistance programs like Medicaid. It's important to explore all options and understand the full financial impact.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="reverse-mortgage-types-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Types of Reverse Mortgages</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Home Equity Conversion Mortgage (HECM):</strong> Federally insured and the most common type.</p>
+        <p><strong>Proprietary Reverse Mortgages:</strong> Private loans for homes with higher values.</p>
+        <p><strong>Single-Purpose Reverse Mortgages:</strong> Offered by some state and local government agencies and non-profits, typically for specific purposes like home repairs.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="reverse-mortgage-repayment-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Repayment and Loan Termination</h2>
+      </div>
+      <div class="modal-body">
+        <p>A reverse mortgage becomes due when you move out of your home, sell your home, or pass away. Your heirs typically have time to pay off the loan or sell the home to cover it. If the home is worth more than the loan balance, the remaining equity goes to your heirs. If the home is worth less, most of the difference is covered by mortgage insurance.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUBTOPIC MODALS - Smart Home Devices -->
+  <div class="subtopic-modal" id="smart-devices-fall-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Fall Detection Systems</h2>
+      </div>
+      <div class="modal-body">
+        <p>Modern fall detection systems use wearable devices or sensors to detect sudden falls and automatically alert emergency contacts or medical services. These devices monitor acceleration and motion patterns to distinguish between normal movement and falls. Many options are available as wearable pendants or smartwatches that can be worn during daily activities. Early response to falls can significantly reduce injury severity.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="smart-devices-voice-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Voice Assistants and Smart Speakers</h2>
+      </div>
+      <div class="modal-body">
+        <p>Voice-activated assistants like Amazon Alexa, Google Assistant, and Apple Siri can help with daily tasks such as setting reminders for medications, making phone calls, playing music, and controlling other smart home devices. These are hands-free solutions that are particularly helpful for those with mobility issues. They can also provide companionship and entertainment, and many have built-in emergency calling features.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="smart-devices-lighting-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Smart Lighting Systems</h2>
+      </div>
+      <div class="modal-body">
+        <p>Smart lighting can be configured to automatically turn on when motion is detected, ensuring you're never walking in darkness. Lights can be scheduled to turn on gradually in the morning, simulating a natural sunrise. They can also be controlled by voice commands or smartphone apps. Proper lighting reduces fall risks and improves overall safety at night.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="smart-devices-medication-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Medication Management Devices</h2>
+      </div>
+      <div class="modal-body">
+        <p>Smart medication dispensers can store up to a month's supply of medications and remind you when it's time to take them. They feature audio and visual alerts and can be set up to alert caregivers if a dose is missed. Some models include automatic refill services. These devices help prevent medication errors and missed doses, which is especially important for seniors taking multiple medications.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="smart-devices-doors-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Smart Door Locks and Sensors</h2>
+      </div>
+      <div class="modal-body">
+        <p>Smart door locks allow you to unlock doors remotely using a smartphone or keypad code, eliminating the need to carry keys. Door sensors can alert you when doors or windows are opened. Some systems integrate with your security system and can send notifications to your phone or caregivers. These devices improve both security and convenience.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="smart-devices-thermostat-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Smart Thermostats</h2>
+      </div>
+      <div class="modal-body">
+        <p>Smart thermostats learn your temperature preferences and adjust automatically to keep your home comfortable while reducing energy costs. They can be controlled remotely via smartphone apps and can be set to maintain safe temperature ranges. Some models include humidity control and can alert you if the temperature becomes dangerously hot or cold.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="smart-devices-cameras-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Smart Cameras and Video Doorbells</h2>
+      </div>
+      <div class="modal-body">
+        <p>Smart video doorbells and cameras allow you to see who's at your door without opening it, record footage for security purposes, and communicate with visitors remotely. Indoor cameras can help caregivers check in on seniors living alone. These devices provide peace of mind and enhance home security while maintaining privacy.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="smart-devices-medical-alert-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Smart Medical Alert Devices</h2>
+      </div>
+      <div class="modal-body">
+        <p>Wearable medical alert devices connect to emergency services and designated contacts when you need help. They often include GPS tracking, fall detection, and the ability to send location information to emergency responders. Many modern medical alert devices are waterproof and can be worn in the shower or while swimming, providing 24/7 protection.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUBTOPIC MODALS - Nutrition, Fitness & Yoga -->
+  <div class="subtopic-modal" id="nutrition-needs-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Nutritional Needs for Older Adults</h2>
+      </div>
+      <div class="modal-body">
+        <p>As we age, our nutritional needs change. Seniors need adequate calcium and vitamin D for bone health, B vitamins for energy and brain function, fiber for digestive health, and protein to maintain muscle mass. Calorie needs may decrease, but the importance of nutrient-dense foods increases. Proper hydration is also crucial but often overlooked. A balanced diet with whole grains, lean proteins, fruits, vegetables, and healthy fats supports overall health and longevity.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="nutrition-balanced-diet-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Creating a Balanced Diet Plan</h2>
+      </div>
+      <div class="modal-body">
+        <p>A balanced diet for seniors should include: fresh fruits and vegetables (half your plate), whole grains (quarter of your plate), lean proteins like fish, chicken, beans, or tofu (quarter of your plate), and healthy fats from nuts, seeds, and olive oil. Limit sodium, sugar, and saturated fats. Consider working with a dietitian to create a personalized meal plan that addresses your specific health conditions and preferences.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="nutrition-safe-exercise-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Safe Exercise Routines for Seniors</h2>
+      </div>
+      <div class="modal-body">
+        <p>Safe exercise for seniors includes low-impact aerobic activities like walking, swimming, or cycling for heart health; strength training twice a week to maintain muscle mass and bone density; flexibility exercises like stretching to maintain range of motion; and balance exercises to prevent falls. Always warm up before exercising and cool down afterward. Consult your doctor before starting a new exercise program, especially if you have existing health conditions.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="nutrition-yoga-benefits-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Benefits of Yoga for Older Adults</h2>
+      </div>
+      <div class="modal-body">
+        <p>Yoga provides numerous benefits for seniors including improved flexibility, enhanced balance and coordination, increased strength, reduced stress and anxiety, better sleep quality, and improved cardiovascular health. Gentle yoga styles like Hatha or Iyengar yoga are particularly suitable for older adults. Yoga also promotes mindfulness and can help with chronic pain management. Many yoga classes are specifically designed for seniors with modifications for various ability levels.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="nutrition-yoga-poses-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Gentle Yoga Poses for Daily Practice</h2>
+      </div>
+      <div class="modal-body">
+        <p>Some gentle yoga poses ideal for seniors include: Mountain Pose (improves posture), Child's Pose (relaxing and restorative), Cat-Cow Stretch (improves spinal flexibility), Seated Forward Bend (stretches hamstrings), Tree Pose (improves balance), and Corpse Pose (final relaxation). These poses should be held for 15-30 seconds without forcing. Always listen to your body and stop if you experience pain. Practice with a yoga instructor initially to ensure proper form.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="nutrition-dietary-restrictions-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Managing Dietary Restrictions</h2>
+      </div>
+      <div class="modal-body">
+        <p>Seniors often have dietary restrictions due to health conditions like diabetes, high blood pressure, or heart disease. Strategies for managing restrictions include: planning meals ahead, reading food labels carefully, using herbs and spices instead of salt, cooking at home more often, and working with a registered dietitian. Common modifications include reducing sodium, limiting sugar and refined carbohydrates, choosing low-fat dairy, and increasing fiber intake gradually.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="nutrition-muscle-loss-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Preventing Muscle Loss and Maintaining Strength</h2>
+      </div>
+      <div class="modal-body">
+        <p>Age-related muscle loss (sarcopenia) can be slowed through regular resistance training and adequate protein intake. Aim for 1.0-1.2 grams of protein per kilogram of body weight daily. Combine resistance exercises with cardiovascular activity and flexibility work. Activities like tai chi and functional strength training that mimic daily movements are particularly beneficial. Regular exercise combined with proper nutrition is the most effective way to maintain muscle mass and functional independence.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="nutrition-mental-health-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Mental Health and Wellness Through Movement</h2>
+      </div>
+      <div class="modal-body">
+        <p>Physical activity has profound effects on mental health, reducing depression and anxiety while improving mood and cognitive function. Exercise increases endorphins, the body's natural mood elevators. Group fitness classes provide social connection, which is vital for mental wellbeing. Even gentle activities like walking with friends or gardening provide both physical and mental health benefits. Combining nutrition, exercise, and mindfulness practices creates a holistic approach to senior wellness.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUBTOPIC MODALS - Vitamins & Immune Support -->
+  <div class="subtopic-modal" id="vitamins-essential-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Essential Vitamins for Seniors</h2>
+      </div>
+      <div class="modal-body">
+        <p>Key vitamins for seniors include Vitamin D (for bone health and immune function), Vitamin B12 (for energy and nerve function), Vitamin C (for immunity and skin health), Vitamin E (antioxidant protection), and folate (for cell division and brain health). Many seniors have deficiencies in these vitamins due to reduced dietary intake or absorption issues. While food sources are preferred, supplementation may be necessary. Always consult with your healthcare provider before starting supplements.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="vitamins-minerals-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Important Minerals for Health</h2>
+      </div>
+      <div class="modal-body">
+        <p>Essential minerals for seniors include calcium (bone health), magnesium (muscle and nerve function), zinc (immune support), iron (oxygen transport), and potassium (heart health). Mineral deficiencies are common in older adults and can contribute to various health problems. Some minerals compete for absorption, so it's important to maintain proper balance. Sources include dairy products, nuts, seeds, leafy greens, and whole grains. Individual mineral needs vary based on age, gender, and health status.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="vitamins-immune-foods-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Immune-Boosting Foods</h2>
+      </div>
+      <div class="modal-body">
+        <p>Foods that support immune function include: citrus fruits rich in Vitamin C, garlic with immune-boosting compounds, ginger with anti-inflammatory properties, almonds with Vitamin E, spinach and kale with antioxidants, mushrooms with beta-glucans, bell peppers with Vitamin C and antioxidants, and berries with polyphenols. Including a variety of colorful fruits and vegetables ensures you get a range of immune-supporting compounds. These foods work synergistically to strengthen your body's defense system.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="vitamins-probiotics-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Probiotics and Gut Health</h2>
+      </div>
+      <div class="modal-body">
+        <p>The gut microbiome plays a crucial role in immune function, with approximately 70% of the immune system located in the gut. Probiotics are beneficial bacteria that support digestive health and immunity. Sources include yogurt with live cultures, kefir, sauerkraut, kimchi, miso, and tempeh. Prebiotic fibers found in garlic, onions, bananas, and whole grains feed beneficial bacteria. A healthy gut microbiome supports nutrient absorption and reduces inflammation.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="vitamins-antioxidants-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Antioxidants and Their Benefits</h2>
+      </div>
+      <div class="modal-body">
+        <p>Antioxidants protect cells from damage caused by free radicals, which increase with age and contribute to chronic diseases. Key antioxidants include Vitamin C, Vitamin E, selenium, and various plant compounds like anthocyanins and flavonoids. Sources include berries, dark chocolate, green tea, nuts, and colorful vegetables. A diet rich in antioxidants may help prevent age-related diseases, support brain function, and maintain skin health. Variety in your diet ensures you get a full spectrum of antioxidant compounds.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="vitamins-drug-interactions-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Drug-Supplement Interactions</h2>
+      </div>
+      <div class="modal-body">
+        <p>Many supplements can interact with medications, affecting their effectiveness or causing adverse effects. For example, Vitamin K can reduce blood thinner effectiveness, and calcium can interfere with certain antibiotics. Always inform your healthcare provider about all supplements you're taking, especially if you're on medications. Some supplements should be taken separately from medications for optimal absorption. Regular review of your supplement regimen with a healthcare provider ensures safety and efficacy.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="vitamins-hydration-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Hydration and Immune Function</h2>
+      </div>
+      <div class="modal-body">
+        <p>Proper hydration is essential for immune function and overall health, yet many seniors don't drink enough water. Dehydration can impair immune response and increase susceptibility to infections. Aim for at least 8 glasses of water daily, more if you're active. Other hydrating beverages include herbal tea, coconut water, and broth. Monitor your hydration status by checking urine color—pale yellow indicates good hydration. Chronic dehydration can affect kidney function and increase fall risk.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="vitamins-personalized-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Creating a Personalized Supplement Plan</h2>
+      </div>
+      <div class="modal-body">
+        <p>Before starting any supplement, have your blood tested to identify deficiencies. Work with a registered dietitian or your healthcare provider to create a personalized supplement plan based on your specific needs, medications, and health conditions. Quality matters—choose supplements from reputable manufacturers that have been third-party tested. Start with one supplement at a time to monitor for side effects. Regular follow-up testing ensures your supplement regimen is working and can be adjusted as needed.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sign Up Popup (appears after 5 seconds) -->
+  <div class="signup-popup" id="signupPopup">
+    <div class="popup-overlay"></div>
+    <div class="popup-content">
+      <button class="close-btn">&times;</button>
+      <h3>Join Our Community</h3>
+      <p>Get personalized health tips and wellness updates delivered to your inbox</p>
+      <form class="signup-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Sign Up Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="contact-us.html">Contact</a>
+        <a href="signin.html">Sign In</a>
+      </div>
+      <div class="footer-section">
+        <h4>Policies</h4>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-conditions.html">Terms & Conditions</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact Info</h4>
+        <p>Email: info@seniorwellness.com</p>
+        <p>Phone: 1-800-WELLNESS</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Senior Wellness Hub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
